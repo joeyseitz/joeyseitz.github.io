@@ -220,15 +220,13 @@ h3{font-size:19px;margin:0;font-weight:600;line-height:1.3}
 .proj:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));border-top-color:var(--accent)}
 .proj-jdot,.proj-jdot:hover{border-top-color:#d5806e}
 .proj-meta{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 18px;display:flex;justify-content:space-between}
-.proj h3{font-family:var(--f-display);font-weight:400;font-size:36px;line-height:1;letter-spacing:.005em;margin:0}
+.proj h3{font-family:var(--f-display);font-weight:400;font-size:32px;line-height:1.05;letter-spacing:.005em;margin:0 0 14px}
+.proj-jdot h3{margin:0}
 .proj-sub{font-size:15px;color:var(--ink);font-weight:500;margin:8px 0 14px}
 .proj p:not(.proj-meta):not(.proj-sub){font-size:15.5px;color:var(--muted);margin:0}
 .jdot-mark{display:flex;align-items:center;gap:12px;color:#d5806e}
 .jdot-mark svg{width:36px;height:auto;fill:currentColor;flex:none}
 .jdot-mark span{font-family:var(--f-mono);font-weight:700;font-size:30px;letter-spacing:.16em}
-.proj-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:10px;margin:18px 0 0;padding-top:14px;border-top:1px dashed var(--line)}
-.proj-stats dt{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.proj-stats dd{margin:2px 0 0;font-family:var(--f-display);font-size:26px;line-height:1.1;color:var(--ink)}
 .split{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
 @media (max-width: 1000px) and (min-width: 821px){.split{grid-template-columns:1fr 1fr}}
 .split > *{min-width:0}
@@ -586,19 +584,12 @@ footer a{text-decoration:none}
       </article>
       <article class="proj">
         <p class="proj-meta">ENGR 161<span>Nov 2026</span></p>
-        <h3>Ethanol plant</h3>
-        <p class="proj-sub">Localized facility design</p>
-        <p>Four-person team designing a corn-ethanol facility to make 100,000 gallons a day at 98%+ purity. We wrote a Python mass-and-energy model that tested 256 equipment combinations and picked the one with the most energy per dollar, then chose a site by weighing cost against its impact on local residents and the environment.</p>
-        <dl class="proj-stats">
-          <div><dt>Purity</dt><dd>99.1%</dd></div>
-          <div><dt>Energy return</dt><dd>10.76</dd></div>
-          <div><dt>Capital cost</dt><dd>$1.9M</dd></div>
-        </dl>
+        <h3>Localized ethanol plant design</h3>
+        <p>Four-person team designing a corn-ethanol facility for a client brief: 100,000 gallons a day at 98%+ purity, at low cost and high energy return. We wrote a Python mass-and-energy model that tested 256 equipment combinations and picked the one with the most energy per dollar: 99.1% purity, an energy return of 10.76, and a $1.9M capital cost. We chose the site by weighing cost against its impact on local residents and the environment.</p>
       </article>
       <article class="proj">
         <p class="proj-meta">ENGR 161<span>Sep 2026</span></p>
-        <h3>Catapult</h3>
-        <p class="proj-sub">Design and build</p>
+        <h3>Catapult design</h3>
         <p>Designed and built a catapult with a four-person team, trading off distance and accuracy against weight and material cost under strict build constraints.</p>
       </article>
     </div>
