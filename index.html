@@ -483,7 +483,7 @@ footer a{text-decoration:none}
           <div class="resume-body">
             <p class="teams-head">résumé</p>
             <p class="resume-title">Joseph R. Seitz</p>
-            <p class="resume-meta">Updated Nov 2026</p>
+            <p class="resume-meta">Updated Dec 2026</p>
             <div class="resume-btns">
               <a class="btn primary" href="Joseph_Seitz_Resume.pdf" target="_blank" rel="noopener">View PDF ↗</a>
             </div>
@@ -789,16 +789,16 @@ footer a{text-decoration:none}
   // img is optional: put a square photo in img/artists/ and point to it here.
   const TOP_ARTISTS_PERIOD = "top artists · this month";
   const TOP_ARTISTS = [
-    { name: "Mari Froes",       img: "img/artists/mari-froes.jpg" },
-    { name: "Coldplay",         img: "img/artists/coldplay.jpg" },
-    { name: "MARO",             img: "img/artists/maro.jpg" },
-    { name: "carbeau",          img: "img/artists/carbeau.jpg" },
-    { name: "Vulfpeck",         img: "img/artists/vulfpeck.jpg" },
-    { name: "Chet Baker",       img: "img/artists/chet-baker.jpg" },
-    { name: "Rex Orange County",img: "img/artists/rex-orange-county.jpg" },
-    { name: "João Gilberto",    img: "img/artists/joao-gilberto.jpg" },
-    { name: "Clairo",           img: "img/artists/clairo.jpg" },
-    { name: "Benny Benack III", img: "img/artists/benny-benack-iii.jpg" },
+    { name: "Mari Froes",       img: "img/artists/mari-froes.jpg", id: "60oAQJsBmykZP3GwjbSL6S" },
+    { name: "Coldplay",         img: "img/artists/coldplay.jpg", id: "4gzpq5DPGxSnKTe4SA8HAU" },
+    { name: "MARO",             img: "img/artists/maro.jpg", id: "3NP4jJcW3R6qO6rbtnH0wn" },
+    { name: "carbeau",          img: "img/artists/carbeau.jpg", id: "5MOkquoZnhyJEcXBpVHR2j" },
+    { name: "Vulfpeck",         img: "img/artists/vulfpeck.jpg", id: "7pXu47GoqSYRajmBCjxdD6" },
+    { name: "Chet Baker",       img: "img/artists/chet-baker.jpg", id: "3rxeQlsv0Sc2nyYaZ5W71T" },
+    { name: "Rex Orange County",img: "img/artists/rex-orange-county.jpg", id: "7pbDxGE6nQSZVfiFdq9lOL" },
+    { name: "João Gilberto",    img: "img/artists/joao-gilberto.jpg", id: "77ZUbcdoU5KCPHNUl8bgQy" },
+    { name: "Clairo",           img: "img/artists/clairo.jpg", id: "3l0CmX0FuQjFxr8SK7Vqag" },
+    { name: "Benny Benack III", img: "img/artists/benny-benack-iii.jpg", id: "4qinsDOSZCJRirJq6Pm8SG" },
   ];
   // ===================================================================
   (function(){
@@ -808,7 +808,7 @@ footer a{text-decoration:none}
     TOP_ARTISTS.forEach((a, i) => {
       const li = document.createElement("li");
       li.innerHTML = `<a class="sp-row" target="_blank" rel="noopener"><span class="rk">${i+1}</span><span class="av"></span><span class="nm"></span><span class="go" aria-hidden="true">↗</span></a>`;
-      li.querySelector("a").href = "https://open.spotify.com/search/" + encodeURIComponent(a.name);
+      li.querySelector("a").href = a.id ? "https://open.spotify.com/artist/" + a.id : "https://open.spotify.com/search/" + encodeURIComponent(a.name);
       li.querySelector("a").setAttribute("aria-label", a.name + " on Spotify (opens in a new tab)");
       const av = li.querySelector(".av");
       av.style.background = colors[i % colors.length];
