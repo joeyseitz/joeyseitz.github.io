@@ -216,6 +216,9 @@ h3{font-size:19px;margin:0;font-weight:600;line-height:1.3}
 .quote figcaption::before{content:"— "}
 @media (prefers-reduced-motion: reduce){.resume-thumb{transition:none}}
 /* projects & work */
+.card-team{position:relative}
+.card-team .pills{padding-right:52px}
+.team-logo{position:absolute;top:18px;right:20px;width:40px;height:auto;fill:#d5806e;filter:drop-shadow(0 0 14px rgba(213,128,110,.25))}
 .split{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
 @media (max-width: 1000px) and (min-width: 821px){.split{grid-template-columns:1fr 1fr}}
 .split > *{min-width:0}
@@ -565,10 +568,11 @@ footer a{text-decoration:none}
   <section id="projects">
     <h2>Projects</h2>
     <div class="split">
-      <article class="card">
-        <div class="pills"><span class="pill">ENGR 161</span><span class="pill yr">Fall 2026 · in progress</span></div>
+      <article class="card card-team">
+        <svg class="team-logo" viewBox="0 0 472 416" role="img" aria-label="JDOT team logo"><path d="M24 16H80V300L300 72H256V16H448V72H395L96 376H24Z"/><rect x="352" y="336" width="72" height="56"/></svg>
+        <div class="pills"><span class="pill">ENGR 161</span><span class="pill">Team JDOT</span><span class="pill yr">Fall 2026</span></div>
         <h3>MACRO Mars cargo rover</h3>
-        <p>Four-person team designing and building a small-scale autonomous Mars cargo rover prototype in response to a mock request for proposals. The rover follows a guideline that breaks into dots and gaps, crosses rough terrain, avoids moving obstacles, and carries cargo from a landing zone to one of three delivery sites and back.</p>
+        <p>Four-person team that designed and built a small-scale autonomous Mars cargo rover prototype in response to a mock request for proposals. The rover follows a guideline that breaks into dots and gaps, crosses rough terrain, avoids moving obstacles, and carries cargo from a landing zone to one of three delivery sites and back.</p>
       </article>
       <article class="card">
         <div class="pills"><span class="pill">ENGR 161</span><span class="pill yr">Nov 2026</span></div>
